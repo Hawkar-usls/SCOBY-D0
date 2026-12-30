@@ -1,0 +1,95 @@
+{
+  "schema_id": "scoby-d0.masala-gau-mata-research.v1",
+  "date": "2026-12-30",
+  "status": "PROPOSED_NOT_VALIDATED",
+  "purpose": "Circular masala chai kombucha beverage plus surplus SCOBY cattle feed research, motivated by zero waste and compassionate support for Gau Mata.",
+  "existing_evidence": {
+    "repository": "Hawkar-usls/SCOBY-D0",
+    "read": [
+      "README.md",
+      "PROJECT_STATUS.json"
+    ],
+    "preserve": [
+      "marine_oil_sorbent",
+      "extremophile_reentry_matrix_coupling",
+      "cross_domain_state_interface_equivalence",
+      "biopapyrus_and_material_process",
+      "legacy_c2_context_engine"
+    ],
+    "known_prior_materials": [
+      "GREEN vs BLACK feedstock",
+      "D0-D3 processing",
+      "birch sap Stage-0 challenger",
+      "BC growth/oxygen/interface controls",
+      "marine sorbent evidence gates"
+    ],
+    "feed_claim": "NOT_ESTABLISHED"
+  },
+  "tracks": {
+    "beverage": {
+      "product": "Milk-free fermented masala chai kombucha",
+      "measure": [
+        "spice formulation",
+        "pH and titratable acidity",
+        "residual sugar",
+        "ethanol",
+        "microbial safety",
+        "shelf stability",
+        "sensory evaluation",
+        "regulatory classification"
+      ]
+    },
+    "feed": {
+      "status": "HOLD_NO_ANIMAL_FEEDING",
+      "tests": [
+        "dry matter",
+        "crude protein and fat",
+        "NDF ADF lignin and cellulose",
+        "organic acids ethanol",
+        "microbiological and mycotoxin screening",
+        "spice residue risk",
+        "in vitro rumen digestibility and gas production with controls",
+        "independent batches",
+        "cost per kg digestible dry matter"
+      ],
+      "constraints": [
+        "NO_FEEDING_BEFORE_VET_AND_REGULATORY_REVIEW",
+        "BEVERAGE_FOOD_GRADE_SCOBY_ONLY",
+        "NO_OIL_SORBENT_OR_CHEMICALLY_TREATED_BC_IN_FEED_STREAM",
+        "NO_SIMULATION_AS_EVIDENCE"
+      ]
+    },
+    "economics": {
+      "inputs": [
+        "tea",
+        "spices",
+        "sugar",
+        "water",
+        "utilities",
+        "labor",
+        "packaging"
+      ],
+      "outputs": [
+        "litres saleable beverage",
+        "kg wet SCOBY",
+        "kg dry SCOBY"
+      ],
+      "required": "Measured mass balance and actual price/cost data before viability claim"
+    }
+  },
+  "outreach": {
+    "beverage": "Eight emails sent 2026-12-30; delivery and interest unconfirmed",
+    "scientific": [
+      {
+        "to": "avishek.Biswas@icar.org.in",
+        "gmail_message_id": "1a2c676fefb81c25"
+      },
+      {
+        "to": "director.ndri@icar.org.in",
+        "gmail_message_id": "1a2c67705f4d372d"
+      }
+    ],
+    "claim": "Sent, not accepted or endorsed"
+  },
+  "next_gate": "Obtain independent lab partner and pre-register measured beverage/feed feasibility protocol."
+}
